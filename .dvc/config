@@ -1,0 +1,4 @@
+[core]
+    remote = census_storage
+['remote "census_storage"']
+    url = ../dvc_storage
